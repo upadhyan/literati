@@ -1,5 +1,9 @@
 # Literati (NeurIPS 2026)
 
+---
+NOTE: PLEASE VISIT https://github.com/optimal-uoft/sgtlearn FOR THE MOST UP-TO-DATE IMPLEMENTATION OF LITERATI. This repository is the code utilized to produce the paper, but we have upgraded! 
+---
+
 This repo is the code for the paper "Literati: Towards Anytime Optimal Shape Generalized Trees via AO*": https://arxiv.org/abs/2609.09299. 
 
 - `src/` — the AO* search engine (Rust, exposed to Python via PyO3)
